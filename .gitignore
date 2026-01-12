@@ -1,0 +1,11 @@
+﻿# OS
+.DS_Store
+Thumbs.db
+
+# Backend (Gradle)
+backend-springboot/.gradle/
+backend-springboot/build/
+
+# Frontend (Angular/Node)
+frontend-angular/**/node_modules/
+frontend-angular/**/dist/
